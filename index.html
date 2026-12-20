@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olimpiada Informática — plan</title><style>
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#1f4e79;--bg:#f6f7f9;--card:#fff;--line:#e2e5ea;--ok:#1e7d3c}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+header.top{background:#1f4e79;color:#fff}
+header.top .wrap{padding:12px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header.top .brand{font-weight:700}
+header.top a{color:#dfe9f3;text-decoration:none;padding:4px 10px;border-radius:6px}
+header.top a.on,header.top a:hover{background:rgba(255,255,255,.18);color:#fff}
+h1{font-size:1.8rem;margin:.3em 0 .5em}
+h2{margin:0 0 .4em;color:var(--accent);font-size:1.3rem}
+h3{margin:1.1em 0 .3em;font-size:1.05rem}
+h3 a{color:inherit;text-decoration:none;border-bottom:1px dashed #9db3c9}
+h3 a:hover{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0;scroll-margin-top:60px}
+.card.exam{border-left:5px solid #c0392b}.card.rest{opacity:.75}.card.contest{border-left:5px solid #d4a017}
+pre{background:#f1f3f6;border:1px solid var(--line);border-radius:6px;padding:10px 12px;overflow-x:auto;font:13px/1.45 Consolas,"SF Mono",Menlo,monospace}
+pre.code{background:#1e2430;color:#e6e9ef;border-color:#1e2430}
+code{background:#f1f3f6;padding:1px 4px;border-radius:4px;font:.9em Consolas,"SF Mono",Menlo,monospace}
+nav.days{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+nav.days a{font-size:.8rem;text-decoration:none;color:var(--accent);background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+nav.days a.exam{border-color:#c0392b;color:#c0392b}nav.days a.contest{border-color:#d4a017;color:#8a6500;font-weight:600}nav.days a.rest{color:var(--muted)}
+.badge{display:inline-block;font-size:.72rem;font-weight:600;padding:1px 8px;border-radius:999px;vertical-align:middle;margin-left:6px}
+.badge.ok{background:#e3f4e8;color:var(--ok)}.badge.todo{background:#eef0f3;color:var(--muted)}
+.meta{color:var(--muted);font-size:.92rem}
+table.sol{width:100%;border-collapse:collapse}
+table.sol td,table.sol th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.sol th{font-size:.85rem;color:var(--muted)}
+.sets ul{columns:2;padding-left:1.2em}@media(max-width:600px){.sets ul{columns:1}}
+a{color:var(--accent)}
+footer{color:var(--muted);font-size:.85rem;margin-top:30px}
+.empty{color:var(--muted);font-style:italic}
+</style></head>
+<body><header class="top"><div class="wrap"><span class="brand">Olimpiada Informática · 21 Jan</span><a class="on" href="index.html">Plan</a><a class="" href="solutions.html">Solutions</a><a class="" href="index.html#problem-sets">Problem sets</a></div></header>
+<div class="wrap"><h1>Training plan: Olimpiada Informática, 21 January</h1>
+<nav class="days"><a class="" href="#sat-19-dec-ua-ii-2015">Sat 19 Dec</a><a class="" href="#sun-20-dec-ua-ii-2015-and-ua-iii-2016">Sun 20 Dec</a><a class="" href="#mon-21-dec-primes-day">Mon 21 Dec</a><a class="" href="#wed-23-dec">Wed 23 Dec</a><a class="" href="#thu-24-dec-light-day">Thu 24 Dec</a><a class="rest" href="#fri-25-dec-rest">Fri 25 Dec</a><a class="" href="#sat-26-dec">Sat 26 Dec</a><a class="" href="#sun-27-dec">Sun 27 Dec</a><a class="" href="#mon-28-dec">Mon 28 Dec</a><a class="" href="#tue-29-dec">Tue 29 Dec</a><a class="" href="#wed-30-dec-ua-i-2014">Wed 30 Dec</a><a class="" href="#thu-31-dec-light-day">Thu 31 Dec</a><a class="rest" href="#fri-1-jan-rest">Fri 1 Jan</a><a class="" href="#sat-2-jan">Sat 2 Jan</a><a class="" href="#sun-3-jan">Sun 3 Jan</a><a class="" href="#mon-4-jan">Mon 4 Jan</a><a class="" href="#tue-5-jan">Tue 5 Jan</a><a class="" href="#wed-6-jan">Wed 6 Jan</a><a class="" href="#fri-8-jan">Fri 8 Jan</a><a class="" href="#sat-9-jan">Sat 9 Jan</a><a class="exam" href="#sun-10-jan-practice-exam-1-oicv-2025-3-hours">Sun 10 Jan</a><a class="" href="#mon-11-jan">Mon 11 Jan</a><a class="" href="#fri-15-jan">Fri 15 Jan</a><a class="exam" href="#sat-16-jan-practice-exam-2-oicv-2026-3-hours">Sat 16 Jan</a><a class="" href="#sun-17-jan">Sun 17 Jan</a><a class="" href="#mon-18-jan-last-practice-day-light">Mon 18 Jan</a><a class="" href="#tue-19-wed-20-jan">Tue 19 – Wed 20 Jan</a><a class="contest" href="#thu-21-jan-olympiad">Thu 21 Jan</a></nav>
+<section class="card sets" id="problem-sets"><h2>Original problem sets (PDF)</h2><p>The full statements, on the organisers' websites:</p><ul><li><a href="https://eps.ua.es/es/ingenieria-informatica/documentos/olimpiada/iii-olimpiada/ejercicios-i-olimpiada.pdf" target="_blank" rel="noopener">UA I (2014)</a></li><li><a href="https://eps.ua.es/es/ingenieria-informatica/documentos/olimpiada/iii-olimpiada/ejercicios-ii-olimpiada.pdf" target="_blank" rel="noopener">UA II (2015)</a></li><li><a href="https://eps.ua.es/es/ingenieria-informatica/documentos/olimpiada/vi-olimpiada/ejercicios-iii-olimpiada-informatica.pdf" target="_blank" rel="noopener">UA III (2016)</a></li><li><a href="https://eps.ua.es/es/ingenieria-informatica/documentos/olimpiada/vi-olimpiada/problemas-iv-olimpiada-informatica.pdf" target="_blank" rel="noopener">UA IV (2017)</a></li><li><a href="https://eps.ua.es/es/ingenieria-informatica/documentos/olimpiada/vi-olimpiada/problemas-v-olimpiada-informatica.pdf" target="_blank" rel="noopener">UA V (2018)</a></li><li><a href="https://eps.ua.es/es/ingenieria-informatica/documentos/olimpiada/vi-olimpiada/ejercicios-vi-olimpiada-informatica.pdf" target="_blank" rel="noopener">UA VI (2019)</a></li><li><a href="https://oicv.org/valencia/wp-content/uploads/2022/01/ejercicios_2022_cas.pdf" target="_blank" rel="noopener">OICV 2022</a></li><li><a href="https://oicv.org/valencia/wp-content/uploads/2023/02/olimpiadas_2023_es.pdf" target="_blank" rel="noopener">OICV 2023</a></li><li><a href="https://oicv.org/ejercicios/ejercicios_24.pdf" target="_blank" rel="noopener">OICV 2024</a></li><li><a href="https://oicv.org/valencia/wp-content/uploads/2025/01/ejercicios-2025-cas.pdf" target="_blank" rel="noopener">OICV 2025 (practice exam 1)</a></li><li><a href="https://oicv.org/valencia/wp-content/uploads/2026/02/oicv2026es.pdf" target="_blank" rel="noopener">OICV 2026 (practice exam 2)</a></li></ul></section>
+<p>Each day lists its problems, what each one asks, and the example input/output from the PDF. Write your program, run it on the example input, and check that your output matches <strong>exactly</strong>.</p>
+<p><strong>Abbreviations used below</strong></p>
+<ul>
+<li><strong>UA I–VI</strong>: Olimpiada Informática de la Universidad de Alicante, editions I (2014) to VI (2019).</li>
+<li><strong>OICV 2022–2026</strong>: Olimpiada Informática de la Comunitat Valenciana. These are the real contest format.</li>
+</ul>
+<p><strong>Python tips</strong></p>
+<ul>
+<li>Read all of the input at once with <code>import sys; data = sys.stdin.read().split()</code>. It doesn't matter how the input is split into lines.</li>
+<li>Truncating to 2 decimals: <code>int(x * 100) / 100</code>, printed with <code>f"{v:.2f}"</code>. Rounding: <code>f"{x:.2f}"</code>.</li>
+<li>Some UA problems are interactive (they print questions like "Introduce movimiento:"). For those, the example below is a sample run, not a fixed output.</li>
+</ul>
+<section class="card " id="sat-19-dec-ua-ii-2015"><h2>Sat 19 Dec — UA II (2015)</h2>
+
+<h3><a href="problem.html?p=01">1. Dibujar figura</a></h3>
+<p>Ask for a number of lines and draw a figure with <code>' '</code>, <code>'*'</code> and <code>'o'</code>. Each <code>print</code> may output only one character. <strong>Example:</strong> the figure is an image in the PDF (example for 6 rows). Look at it before you start.</p>
+<h3><a href="problem.html?p=02">2. Número mínimo de monedas</a><span class="badge ok">✓ solved</span></h3>
+<p>Given an amount in cents, print the minimum number of coins (1c, 2c, 5c, 10c, 20c, 50c, 1€, 2€) and how many of each.</p>
+<pre>Indique cantidad de céntimos: 487
+Monedas necesarias: 7
+2 de 2 euros
+1 de 50 céntimos
+1 de 20 céntimos
+1 de 10 céntimos
+1 de 5 céntimos
+1 de 2 céntimos</pre>
+<h3><a href="problem.html?p=03">3. Número del César</a><span class="badge ok">✓ solved</span></h3>
+<p>Encrypt or decrypt text by shifting each letter <code>n</code> positions, wrapping around the alphabet.</p>
+<pre>¿Quieres cifrar o descifrar? (c/d): c
+Número del César: 3
+Cadena: abcdefghijklmnopqrstuvwxyz
+Resultado: defghijklmnopqrstuvwxyzabc</pre>
+</section>
+<section class="card " id="sun-20-dec-ua-ii-2015-and-ua-iii-2016"><h2>Sun 20 Dec — UA II (2015) and UA III (2016)</h2>
+
+<h3><a href="problem.html?p=04">4. Piedra, Papel, Tijera (UA II)</a></h3>
+<p>Play rock-paper-scissors against a random computer choice (<code>random.randint(0, 2)</code>).</p>
+<pre>¿Piedra, papel o tijera? (p/a/t): p
+El ordenador ha elegido: Papel
+¡Has perdido!</pre>
+<h3><a href="problem.html?p=05">5. Adivinar número (UA II)</a></h3>
+<p>The computer guesses your number (0–100) in at most 10 tries, using your answers <code>&gt;</code>, <code>&lt;</code>, <code>=</code>. Hint: binary search.</p>
+<pre>Piensa un número
+¿Has pensado ya tú número?
+Creo que es el: 50
+¿Es mayor, menor o he acertado? (&gt;/&lt;/=): &gt;
+Creo que es el: 75
+¿Es mayor, menor o he acertado? (&gt;/&lt;/=): =
+¡Bien, he ganado!</pre>
+<h3><a href="problem.html?p=06">6. Palabras secretas (UA III)</a></h3>
+<p>Encode (<code>c</code>) or decode (<code>d</code>) a word by shifting letters by a seed number. Characters that aren't letters are copied unchanged.</p>
+<pre>codificar  HOLA!!!  semilla 5  -&gt;  MTQF!!!
+decodificar FINTX   semilla 5  -&gt;  ADIOS</pre>
+<h3><a href="problem.html?p=07">7. Dibujar rectángulo (UA III)</a></h3>
+<p>Ask for a character, rows, columns and C (outline) or R (filled), then draw the rectangle.</p>
+<pre>Introduce un carácter: +
+Número de filas: 5
+Número de columnas: 6
+Contorno o Relleno (C o R): C
+++++++
++    +
++    +
++    +
+++++++</pre>
+</section>
+<section class="card " id="mon-21-dec-primes-day"><h2>Mon 21 Dec — Primes day</h2>
+
+<h3><a href="problem.html?p=08">8. Calculador de números primos (UA IV, 2017)</a></h3>
+<p>Print all primes from 2 to m.</p>
+<pre>Introduzca el valor m: 21
+Números primos: 2 3 5 7 11 13 17 19</pre>
+<h3><a href="problem.html?p=09">9. OOIICCVV (OICV 2023)</a></h3>
+<p>For each case, read four numbers <code>no ni nc nv</code> and print that many O's, I's, C's and V's. <strong>Input</strong></p>
+<pre>4
+1 1 1 1
+2 2 2 2
+1 3 4 2
+0 2 0 1</pre>
+<p><strong>Output</strong></p>
+<pre>OICV
+OOIICCVV
+OIIICCCCVV
+IIV</pre>
+<h3><a href="problem.html?p=10">10. Primos (OICV 2024)</a></h3>
+<p>For each case <code>n k</code>: if <code>k = 0</code>, print SI or NO (is n prime?). If <code>k &gt; 0</code>, print the k primes bigger than n. <strong>Input</strong></p>
+<pre>4
+17 0
+12 0
+12 4
+17 3</pre>
+<p><strong>Output</strong></p>
+<pre>SI
+NO
+13 17 19 23
+19 23 29</pre>
+</section>
+<section class="card " id="wed-23-dec"><h2>Wed 23 Dec</h2>
+
+<h3><a href="problem.html?p=11">11. Comprobador de ISBN (UA IV, 2017)</a></h3>
+<p>An ISBN is valid if 10·d1 + 9·d2 + … + 1·d10 is a multiple of 11 (<code>X</code> = 10). Part 2: if one digit is <code>?</code>, find it.</p>
+<pre>Introduzca ISBN: 0201103311
+El ISBN es válido
+Introduzca ISBN: 0201103411
+El ISBN no es válido
+Introduzca ISBN: 15688?111X
+El dígito que falta es 1</pre>
+<h3><a href="problem.html?p=12">12. Carrera de canguros (UA V, 2018)</a></h3>
+<p>Two kangaroos have a start position and a jump length. Do they ever land on the same spot at the same time?</p>
+<pre>Posición inicial canguro 1: 0
+Longitud de salto canguro 1: 3
+Posición inicial canguro 2: 4
+Longitud de salto canguro 2: 2
+Alcanza? SI</pre>
+<pre>Posición inicial canguro 1: 0
+Longitud de salto canguro 1: 2
+Posición inicial canguro 2: 5
+Longitud de salto canguro 2: 3
+Alcanza? NO</pre>
+</section>
+<section class="card " id="thu-24-dec-light-day"><h2>Thu 24 Dec — light day</h2>
+
+<h3><a href="problem.html?p=13">13. Multiplicaciones de tres cifras (UA V, 2018)</a></h3>
+<p>Show a 3-digit × 3-digit multiplication step by step, like on paper.</p>
+<pre>Introduce el multiplicando (3 cifras): 367
+Introduce el multiplicador (3 cifras): 251
+El producto de la multiplicación es: 92117
+El proceso es:
+     367
+   x 251
+--------
+     367
+   1835x
+   734xx
+--------
+   92117</pre>
+<p>(Check the exact alignment in the PDF.)</p>
+</section>
+<section class="card rest" id="fri-25-dec-rest"><h2>Fri 25 Dec — rest 🎄</h2>
+
+</section>
+<section class="card " id="sat-26-dec"><h2>Sat 26 Dec</h2>
+
+<h3><a href="problem.html?p=14">14. Recuento de Borda (UA III, 2016)</a></h3>
+<p>Every ballot ranks n candidates. Position i gets n−i points. Print the p candidates with the most points. Ties go in the order of the candidate list. With no ballots, print <code>VOTACION ANULADA</code>. Read until the end of input. <strong>Input</strong></p>
+<pre>Borda
+1
+4
+Pablo Rivera
+Albert Sanchez
+Pedro Iglesias
+Mariano Garzon
+1 4 2 3
+2 3 1 4
+3 2 1 4
+4 2 3 1
+4 3 2 1
+1 4 2 3</pre>
+<p><strong>Output</strong></p>
+<pre>Albert Sanchez</pre>
+<p>With p = 2: <code>Albert Sanchez</code>, <code>Mariano Garzon</code>. With p = 3, add <code>Pablo Rivera</code>.</p>
+</section>
+<section class="card " id="sun-27-dec"><h2>Sun 27 Dec</h2>
+
+<h3><a href="problem.html?p=15">15. Sopa de letras (UA IV, 2017)</a></h3>
+<p>Find each word in a letter grid (horizontal or vertical, both directions, case-insensitive). Print the row and column of its first letter. If a word appears more than once, use the occurrence nearest the top-left. <strong>Input</strong></p>
+<pre>8 11
+abcDEFGhigg
+hEbkWalDorf
+FtaAwaldORm
+FtmimrLqsrc
+byBArBeTTYv
+KlIbqwikomk
+strEBGadhrb
+yUiqlxcnBjk
+4
+Waldorf
+Bambi
+Betty
+Dagbert</pre>
+<p><strong>Output</strong></p>
+<pre>2 5
+2 3
+1 2
+7 8</pre>
+</section>
+<section class="card " id="mon-28-dec"><h2>Mon 28 Dec</h2>
+
+<h3><a href="problem.html?p=16">16. Juego de dados (UA VI, 2019)</a></h3>
+<p>Read 4 dice (6 faces each, values 1–8). Do dice 1+2 give every sum with the same frequency as dice 3+4?</p>
+<pre>Input A:              Input B:              Input C:
+1 2 3 4 5 6           1 2 3 4 5 6           1 1 1 2 2 2
+1 2 3 4 5 6           1 2 3 4 5 6           3 3 3 4 4 4
+1 2 2 3 3 4           1 2 2 3 3 4           2 2 2 3 3 3
+1 3 4 5 6 8           1 2 3 4 5 6           2 2 2 3 3 3
+Output: Juego justo   Juego injusto         Juego justo</pre>
+<h3><a href="problem.html?p=17">17. Números Perfectos y Ambiciosos (OICV 2022)</a></h3>
+<p>For each number (&lt; 1000), print <code>P</code> if it is perfect (sum of proper divisors = itself) or <code>A</code> if it is "ambitious" (its aliquot sequence reaches a perfect number). Otherwise print <code>N</code>. A sequence with more than 10 terms doesn't count as ambitious. The PDF text has no example input. This one is built from the examples in the statement (6 is perfect; 95 → 25 → 6 is ambitious; 15 → 9 → 4 → 3 → 1 is neither): <strong>Input</strong></p>
+<pre>3
+6
+95
+15</pre>
+<p><strong>Output</strong></p>
+<pre>P
+A
+N</pre>
+</section>
+<section class="card " id="tue-29-dec"><h2>Tue 29 Dec</h2>
+
+<h3><a href="problem.html?p=18">18. Grandes números (UA V, 2018)</a></h3>
+<p>Read two positive integers with up to 1000 digits. Print each abbreviated (first 5 digits + <code>...</code> + last 5, or in full if it has ≤ 10 digits), then print their full sum. <strong>Do the addition digit by digit with lists.</strong> That's the point of the exercise, even though Python's <code>int</code> could do it directly.</p>
+<pre>Gran número 1: 12309...00001
+Gran número 2: 12309...00002
+Suma:
+(the full sum, see PDF)</pre>
+</section>
+<section class="card " id="wed-30-dec-ua-i-2014"><h2>Wed 30 Dec — UA I (2014)</h2>
+
+<h3><a href="problem.html?p=19">19. El juego del Tic-tac-toe</a></h3>
+<p>Two players take turns entering <code>fila columna</code> (1–3). Reject invalid moves, show the board after each move, and detect a win or a draw. See the sample run in the PDF.</p>
+<h3><a href="problem.html?p=20">20. El juego de la vida</a></h3>
+<p>Conway's Game of Life on a toroidal (wrap-around) N×M board. The user chooses the "survive" and "birth" neighbour counts and the number of generations. Start: 4×4 board with live cells (2,2), (2,3), (3,3), (3,4); survive = <code>2 3</code>, birth = <code>3</code>:</p>
+<pre>inicial      gen 1        gen 2        gen 3
+----         ----         --#-         -###
+-##-         -###         -#-#         -#-#
+--##         -###         -#-#         -#-#
+----         ----         --#-         -###</pre>
+</section>
+<section class="card " id="thu-31-dec-light-day"><h2>Thu 31 Dec — light day</h2>
+
+<h3><a href="problem.html?p=21">21. Con corazón (OICV 2024)</a></h3>
+<p>Smooth a signal with a moving average of k points (k odd), <strong>rounded</strong> to the nearest integer. Option 0: leave the edges unchanged. Option 1: extend the first and last values outwards. <strong>Input / Output 1</strong></p>
+<pre>0 27 3
+0 2 1 4 16 3 -1 0 1 2 1 -2 -5 3 8 15 30 60 55 40 28 12 -1 -10 -6 -4 1
+-&gt;
+0 1 2 7 8 6 1 0 1 1 0 -2 -1 2 9 18 35 48 52 41 27 13 0 -6 -7 -3 1</pre>
+<p><strong>Input / Output 2</strong></p>
+<pre>1 27 3
+0 2 1 4 16 3 -1 0 1 2 1 -2 -5 3 8 15 30 60 55 40 28 12 -1 -10 -6 -4 1
+-&gt;
+1 1 2 7 8 6 1 0 1 1 0 -2 -1 2 9 18 35 48 52 41 27 13 0 -6 -7 -3 -1</pre>
+<p>(With <code>k = 1</code>, the output equals the input.) Careful: Python's <code>round()</code> rounds 2.5 to 2. Check which rounding the examples expect.</p>
+</section>
+<section class="card rest" id="fri-1-jan-rest"><h2>Fri 1 Jan — rest 🎉</h2>
+
+</section>
+<section class="card " id="sat-2-jan"><h2>Sat 2 Jan</h2>
+
+<h3><a href="problem.html?p=22">22. Monumentos (OICV 2023)</a></h3>
+<p>Read a version number and Roman numerals until <code>RIP</code>. Version 0: print how many there are. Version 1: print the oldest year as a normal number (no CM/CD/XC/XL/IX/IV). Version 2: print the two oldest years in Roman numerals (any valid numeral).</p>
+<pre>0 MM MCLXVII MDCCXV RIP          -&gt;  3
+1 MM MCLXVII MDCCXV RIP          -&gt;  1167
+2 MCDXCII MMXXII CMXLIX MCMLXXXIV RIP  -&gt;  CMXLIX MCDXCII</pre>
+<h3><a href="problem.html?p=23">23. Batalla de samuráis (UA VI, 2019)</a></h3>
+<p>Each team has 7 samurai whose powers must add up to 30. The fight starts at a random samurai and goes in order. The weaker one dies, and both die on a tie. A team loses when more than half of its samurai are dead.</p>
+<pre>&gt; Equipo 1
+&gt; Introduce potencia de los samurai: 1 3 5 5 7 8 2
+&gt; Error no suma 30 la potencia total
+&gt; Introduce potencia de los samurai: 1 3 5 5 7 8 1
+&gt; Perfecto, equipo completado
+&gt; Equipo 2
+&gt; Introduce potencia de los samurai: 6 6 6 6 1 1 4
+&gt; Perfecto, equipo completado
+&gt; Empieza Batalla
+&gt; Empezamos batalla con samurai 3
+&gt; Samurai 3. Gana jugador 2. 5 vs 6
+&gt; Samurai 4. Gana jugador 2. 5 vs 6
+&gt; Samurai 5. Gana jugador 1. 7 vs 1
+&gt; Samurai 6. Gana jugador 1. 8 vs 1
+&gt; Samurai 7. Gana jugador 2. 1 vs 4
+&gt; Samurai 1. Gana jugador 2. 1 vs 6
+&gt; El equipo 2 vence, el jugador 1 tiene 4 bajas.</pre>
+</section>
+<section class="card " id="sun-3-jan"><h2>Sun 3 Jan</h2>
+
+<h3><a href="problem.html?p=24">24. ¡Están vivos! (OICV 2023)</a></h3>
+<p>Simulate creatures in a vector (0 = food, 1 = child, 2 = adult, 3 = adult with child) for It iterations, following 4 rules (read them carefully in the PDF). Print every state, including the first. Build each new state in a <strong>new</strong> list. <strong>Input / Output 1</strong></p>
+<pre>6 1
+0 0 1 2 0 0
+-&gt;
+0 0 1 2 0 0
+0 0 2 2 0 0</pre>
+<p><strong>Input / Output 2</strong></p>
+<pre>10 6
+0 0 0 0 0 2 2 0 0 0
+-&gt;
+0 0 0 0 0 2 2 0 0 0
+0 0 0 0 1 3 3 0 0 0
+0 0 0 0 2 2 2 0 0 0
+0 0 0 1 3 3 2 0 0 0
+0 0 0 2 2 2 2 0 0 0
+0 0 1 3 3 3 3 1 0 0
+0 0 2 2 0 0 2 2 0 0</pre>
+<p><strong>Input / Output 3</strong></p>
+<pre>12 5
+2 2 0 0 1 3 3 1 2 2 2 0
+-&gt;
+2 2 0 0 1 3 3 1 2 2 2 0
+3 3 1 0 2 2 0 0 2 3 3 1
+0 2 2 1 3 3 0 0 2 2 0 0
+1 3 3 0 2 2 0 1 3 3 0 0
+0 2 2 1 3 3 0 2 2 2 0 0
+1 3 3 0 2 2 1 3 3 2 0 0</pre>
+</section>
+<section class="card " id="mon-4-jan"><h2>Mon 4 Jan</h2>
+
+<h3><a href="problem.html?p=25">25. Laberinto aritmético (OICV 2024)</a></h3>
+<p>Start at an arrow and follow the arrows (<code>^ v &lt; &gt;</code>). Collect the digits and operators you pass, compute the result when you reach <code>@</code>, and print it. Print <code>SIN SOLUCION</code> if you leave the board, loop forever, or the operation sequence is invalid. <strong>Input</strong></p>
+<pre>5 6
+0 1
+0&gt;03v0
+&gt;v00+0
+=0v40&lt;
+0@*0&gt;^
+^2&lt;000</pre>
+<p><strong>Output</strong></p>
+<pre>14</pre>
+<p>(Path: (3 + 4) * 2 = 14. To detect an endless loop, remember each (row, column, direction) you've already visited.)</p>
+</section>
+<section class="card " id="tue-5-jan"><h2>Tue 5 Jan</h2>
+
+<h3><a href="problem.html?p=26">26. Concierto (OICV 2024)</a></h3>
+<p>A circular list of 12 bands (in the PDF). Starting from a given band, choose N bands in list order, with each jump ≤ S positions and at most one full lap, ending back at the first band. Count the possible concerts. <strong>Input</strong></p>
+<pre>Aitana
+4
+3</pre>
+<p><strong>Output</strong></p>
+<pre>1</pre>
+<p>(The only option is [Aitana, Dorian, Love of Lesbian, The Killers, Aitana].) Use recursion: from the current position, try jumps of 1..S.</p>
+</section>
+<section class="card " id="wed-6-jan"><h2>Wed 6 Jan</h2>
+
+<h3><a href="problem.html?p=27">27. Juego automático de Tic-tac-toe (UA I, 2014)</a></h3>
+<p>Add a computer player "Joshua" (plays <code>x</code>) to problem 19. It must choose the best move by looking at all of the opponent's possible replies: <strong>minimax</strong>. See the sample run in the PDF.</p>
+</section>
+<section class="card " id="fri-8-jan"><h2>Fri 8 Jan</h2>
+
+<h3><a href="problem.html?p=28">28. La maleta de medicamentos (OICV 2023)</a></h3>
+<p>Up to 5 types of medicine boxes, each with a volume, a value and a minimum number of boxes. Maximise the total value without going over the case's capacity. Idea: put the minimum boxes in first, then do an <strong>unbounded knapsack</strong> on the space that's left. <strong>Input</strong></p>
+<pre>3 10000
+135 8 10
+190 11 4
+20 1 9</pre>
+<p><strong>Output</strong></p>
+<pre>589</pre>
+</section>
+<section class="card " id="sat-9-jan"><h2>Sat 9 Jan</h2>
+
+<h3><a href="problem.html?p=29">29. Exposición de pinturas (OICV 2024)</a></h3>
+<p>Given up to 10 rectangles (corners in 0–99), print the perimeter of their union. Idea: mark each 1×1 cell on a 100×100 grid, then count the cell edges that border an empty cell.</p>
+<pre>Example 1:            Example 2:     Example 3:     Example 4:
+4                     2              2              2
+2 3 5 8               1 1 4 4        1 1 5 5        2 2 7 7
+4 6 10 12             5 5 8 8        3 3 8 8        3 3 6 6
+9 5 13 9
+7 2 11 4
+Output: 54            24             28             20</pre>
+<h3><a href="problem.html?p=30">30. La búsqueda del tesoro (UA III, 2016)</a></h3>
+<p>A text adventure on a map of rooms 0–5 (the map is a figure in the PDF). A vampire and a treasure are placed randomly. Move with N/E/S/O until you find one of them. Reject invalid directions.</p>
+<pre>Estás en la habitación: 0
+¿A dónde quieres ir? ["N", "E"] &gt; E
+Has escogido la dirección: Este
+Y te mueves a la habitación: 1
+...
+Has encontrado el tesoro!!</pre>
+</section>
+<section class="card exam" id="sun-10-jan-practice-exam-1-oicv-2025-3-hours"><h2>Sun 10 Jan — 📝 PRACTICE EXAM 1: OICV 2025, 3 hours</h2>
+<p>Do the 4 problems without looking at the examples below first. Use them afterwards to check your work.</p>
+<h3><a href="problem.html?p=E1">E1. Streamer Stats Challenge</a></h3>
+<p>For each streamer, print the peak viewers, the "most hyped" moment (highest messages/viewers ratio) and the longest run of rising viewers. Then print the three awards. <strong>Input</strong></p>
+<pre>3
+Rubius 4 1000 500 1500 800 2000 1200 1800 1000
+Ibai 3 2500 1500 3000 2000 2800 1800
+Auronplay 5 1200 600 1300 700 1100 500 1400 800 1600 1000</pre>
+<p><strong>Output</strong></p>
+<pre>Rubius
+MAX= 2000
+HYPE= 3 (0.60)
+RACHA= 3
+Ibai
+MAX= 3000
+HYPE= 2 (0.67)
+RACHA= 2
+Auronplay
+MAX= 1600
+HYPE= 5 (0.62)
+RACHA= 3
+PREMIOS ESLAND
+PREMIO AUDIENCIA Ibai (3000)
+PREMIO RATIO Ibai (0.64)
+PREMIO CONSTANTE Ibai (16.67)</pre>
+<p>More examples:</p>
+<pre>1
+ElRubius 5 1000 100 1500 200 2000 300 2500 400 3000 500
+-&gt;
+ElRubius
+MAX= 3000
+HYPE= 5 (0.17)
+RACHA= 5
+PREMIOS ESLAND
+PREMIO AUDIENCIA ElRubius (3000)
+PREMIO RATIO ElRubius (0.14)
+PREMIO CONSTANTE ElRubius (66.67)</pre>
+<pre>1
+Ibai 4 5000 1000 1000 800 8000 2000 2000 1000
+-&gt;
+Ibai
+MAX= 8000
+HYPE= 2 (0.80)
+RACHA= 2
+PREMIOS ESLAND
+PREMIO AUDIENCIA Ibai (8000)
+PREMIO RATIO Ibai (0.44)
+PREMIO CONSTANTE Ibai (87.50)</pre>
+<h3><a href="problem.html?p=E2">E2. El emperador de 'words'</a></h3>
+<p>Score each word against the original. Every shared k-letter sequence is worth k points, and each sequence counts only once. A word is disqualified (−1) if it shares a sequence of length n, or if it is shorter than n. Print the words sorted by score, keeping the input order on ties.</p>
+<pre>1 maneras nevera              -&gt;  nevera -1
+1 nevera tetera               -&gt;  tetera -1
+2 nevera horno                -&gt;  horno 2
+3 nevera eva                  -&gt;  eva 5
+4 nevera tetera tartera       -&gt;  tetera 10 / tartera 10
+3 nevera tetera frigorifico   -&gt;  frigorifico 1 / tetera -1
+4 nevera tetera frigorifico   -&gt;  tetera 10 / frigorifico 1</pre>
+<p>(<code>/</code> means a new line.)</p>
+<h3><a href="problem.html?p=E3">E3. Viajando con números en la cabeza</a></h3>
+<p>Chained numbers: each number starts with the last half of the previous one's digits (rounded up for odd lengths: 236 → 36…), and leading zeros count. Mode 1: is the sequence valid? Mode 2: the same, but every number must also be prime and none can repeat. Mode 3: build the chain from a starting prime, always choosing the largest unused prime. <strong>Mode 1</strong></p>
+<pre>1
+6
+4 236 360 601 018
+4 236 360 601 18
+5 9826 2671 7182 8254 5479
+4 223 231 305 153
+7 9826 2671 7182 8254 5426 2671 7119
+4 9826 2671 718 1821
+-&gt;
+1
+0
+1
+0
+0
+0</pre>
+<p><strong>Mode 2</strong></p>
+<pre>2
+5
+4 223 233 337 379
+4 223 239 937 373
+7 9829 2939 3929 2939 3911 1103 0311
+5 3929 2939 3911 1103 311
+4 9829 2939 3939 3929
+-&gt;
+1
+0
+0
+0
+0</pre>
+<p><strong>Mode 3</strong></p>
+<pre>3
+3
+13
+701
+1234
+-&gt;
+7 13 37 79 97 73 31 19
+11 701 019 199 997 977 773 739 397 971 719 197
+0</pre>
+<p>(Numbers go up to 2,000,000, so use a <strong>sieve of Eratosthenes</strong>.)</p>
+<h3><a href="problem.html?p=E4">E4. Sudoku Checker (statement in Valencian)</a></h3>
+<p>Read the mode (1 or 2) and a 9×9 grid (0 = empty). Print <code>OK</code> or <code>ERROR</code>. In mode 2, if there's an error, also print the grid with every correct, non-duplicated cell replaced by <code>.</code>. <strong>Input</strong></p>
+<pre>1
+9 2 3 7 6 1 8 4 5
+5 4 6 8 9 2 3 7 1
+8 1 7 5 4 3 9 6 2
+7 6 9 2 5 4 1 3 8
+1 3 5 9 8 6 4 2 7
+4 8 2 1 3 7 6 5 9
+2 7 4 3 1 9 5 8 6
+6 9 8 4 7 5 2 1 3
+3 5 1 6 2 8 7 9 4</pre>
+<p><strong>Output:</strong> <code>OK</code></p>
+<p><strong>Input</strong></p>
+<pre>2
+1 2 3 4 5 6 7 8 9
+2 0 4 5 6 7 8 9 1
+3 4 5 0 7 8 9 1 2
+4 5 6 7 8 9 1 2 3
+5 6 7 8 9 1 9 3 4
+6 7 8 9 1 0 3 4 5
+7 8 9 1 2 3 4 1 6
+8 9 1 2 3 4 5 6 7
+9 1 2 3 4 5 6 7 8</pre>
+<p><strong>Output</strong></p>
+<pre>ERROR
+. 2 3 . 5 6 . 8 9
+2 0 4 5 6 7 8 9 1
+3 4 . 0 7 . 9 1 .
+. 5 6 . 8 9 . . 3
+5 6 7 8 9 1 9 3 4
+6 7 . 9 1 0 3 4 .
+. 8 9 1 2 3 . 1 6
+8 9 1 2 3 4 . 6 7
+9 1 . 3 4 . 6 7 .</pre>
+</section>
+<section class="card " id="mon-11-jan"><h2>Mon 11 Jan</h2>
+<ul>
+<li><strong>Review exam 1.</strong> Fix every problem until all the examples above pass.</li>
+</ul>
+<h3><a href="problem.html?p=31">31. Conecta 4 (UA VI, 2019)</a></h3>
+<p>Connect Four on an n×n board, one player against the computer. Pieces drop to the lowest free cell. Check 4 in a row horizontally, vertically and on both diagonals. Show the board before each move. See the sample run in the PDF.</p>
+</section>
+<section class="card " id="fri-15-jan"><h2>Fri 15 Jan</h2>
+
+<h3><a href="problem.html?p=32">32. Zona de bajas emisiones (OICV 2023)</a></h3>
+<p>Pollution stations measure levels in each time slot. A slot's <strong>scenario</strong> depends on the second-highest reading: &lt; 180 → 1, ≥ 180 → 2, ≥ 200 → 3, ≥ 400 → 4, ≥ 500 → 5. Caso 1: print the scenarios for the requested days. Caso 2: score each vehicle's hours in the zone using Tabla 3 in the PDF (the first penalised hour is free). <strong>Caso 1 input</strong></p>
+<pre>3 3 5
+1 1 505 699 34 88 614
+1 2 535 391 493 84 472
+1 3 373 401 34 480 285
+3 1 55 468 98 611 367
+3 2 313 367 187 688 673
+3 3 328 393 456 510 30
+2 1 678 386 214 425 227
+2 2 77 387 582 348 25
+2 3 505 587 260 573 207
+1
+1
+3
+2</pre>
+<p><strong>Output</strong></p>
+<pre>1 5 4 1 1 4
+3 3 3 2 5 3
+2 5 3 3 4 3</pre>
+<p>(The first line is missing from the PDF text. I worked it out from the rule above, and it matches the other two lines.)</p>
+<p><strong>Caso 2 input</strong></p>
+<pre>2 3 12
+1 1 262 473 398 89 446 71 229 201 166 445 176 154
+1 2 90 389 458 485 276 431 438 174 522 561 109 381
+1 3 305 421 392 260 496 325 313 486 28 221 110 593
+2 1 463 339 372 104 600 494 81 154 127 532 106 110
+2 2 357 191 256 503 555 152 214 58 307 41 476 469
+2 3 236 519 237 56 568 473 34 157 518 465 553 535
+2
+B 2 1 9 12 2 20 22
+C 3 1 10 11 2 0 5 2 7 12
+ECO 3 1 10 11 2 0 5 2 7 12
+CERO 3 1 10 11 2 0 5 2 7 12
+SIN 3 1 10 11 2 0 5 2 7 12</pre>
+<p><strong>Output</strong></p>
+<pre>-4
+2
+1
+2
+-17</pre>
+<ul>
+<li>If you have time left, <strong>redo <em>¡Están vivos!</em> or <em>Laberinto aritmético</em> from scratch</strong>, timed.</li>
+</ul>
+</section>
+<section class="card exam" id="sat-16-jan-practice-exam-2-oicv-2026-3-hours"><h2>Sat 16 Jan — 📝 PRACTICE EXAM 2: OICV 2026, 3 hours</h2>
+
+<h3><a href="problem.html?p=E5">E5. Código secreto</a></h3>
+<p>Build a substitution alphabet by counting n letters around the alphabet and removing each selected letter (like the Josephus problem). Encrypt the text after removing spaces, commas and full stops. Input <code>0 n2</code> means decrypt.</p>
+<pre>1                                -&gt;  ABCD
+ABCD
+
+5                                -&gt;  EJOT
+ABCD
+
+5                                -&gt;  OZWTETUYRHUYRZIRYOBYHU
+CUIDADO, ESTO ES UN SECRETO.
+
+0 5                              -&gt;  CUIDADOESTOESUNSECRETO
+OZWTETUYRHUYRZIRYOBYHU</pre>
+<h3><a href="problem.html?p=E6">E6. La ciudad de los colores</a></h3>
+<p>A board game: a card with C moves you to the next square of colour C, and a card with CC moves you to the second one. If there is no such square ahead, you go to the last square. Part 1: one player, print the cards used and the final square. Part 2: 2–4 players and several games, ending with a line <code>0 …</code>. <strong>Part 1</strong></p>
+<pre>1 13 6
+RYGPBRYGBRPOP
+R
+GG
+B
+P
+B
+P
+-&gt;
+5 13</pre>
+<p><strong>Part 2</strong></p>
+<pre>2 13 8
+RYGPBRYGBRPOP
+R
+B
+GG
+Y
+P
+B
+P
+RR
+2 6 5
+RYGRYB
+R
+YY
+G
+G
+B
+3 9 6
+QQQQQQQQQ
+Q
+QQ
+Q
+Q
+QQ
+Q
+0 6 0
+-&gt;
+El jugador 1 gana con 7 cartas.
+El jugador 2 gana con 4 cartas.
+Nadie gana con 6 cartas.</pre>
+<h3><a href="problem.html?p=E7">E7. Incidencia acumulada de virus</a></h3>
+<p>Mode n = 1: cumulative average up to each day. n ≥ 2: moving average of the last n days (average from the start for the first n−1 days). n ≤ 0: <code>VALOR INICIAL NO VALIDO</code>. Results are <strong>truncated</strong> to 2 decimals, not rounded.</p>
+<pre>1          -&gt;  1.00
+4              2.00
+1              2.66
+3              3.75
+4
+7</pre>
+<pre>0          -&gt;  VALOR INICIAL NO VALIDO
+3
+2
+2
+2</pre>
+<pre>5          -&gt;  1.00
+10             2.00
+1              2.66
+3              3.75
+4              4.80
+7              7.00
+9              9.40
+12             11.80
+15             13.20
+16             13.40
+14
+10</pre>
+<p>(The input is the left column, one number per line: n, number of days, then the daily cases.)</p>
+<h3><a href="problem.html?p=E8">E8. Incendio forestal</a></h3>
+<p>Fire (F) spreads to orthogonally adjacent trees (T) each step. Empty cells (E) block it. K = −1: spread until nothing changes. K &gt; 0: at most K steps. Print the number of burnt trees and the final grid.</p>
+<pre>-1 3 4      -&gt;   9
+TFTT             FFFF
+TTTT             FFFF
+TEET             FEEF</pre>
+<pre>3 5 5       -&gt;   9
+TFTTT            FFFFF
+TTTTT            FFFFT
+TEETT            FEETT
+TETTT            TETTT
+TTTTT            TTTTT</pre>
+<pre>-1 4 5      -&gt;   4
+FTTTT            FFFFF
+EEEEE            EEEEE
+TTTTT            TTTTT
+TTTTT            TTTTT</pre>
+<p>(There is a 4th, 10×10 example in the PDF.)</p>
+</section>
+<section class="card " id="sun-17-jan"><h2>Sun 17 Jan</h2>
+<ul>
+<li><strong>Review exam 2.</strong> Fix everything until all the examples pass.</li>
+</ul>
+</section>
+<section class="card " id="mon-18-jan-last-practice-day-light"><h2>Mon 18 Jan — last practice day (light)</h2>
+<ul>
+<li>Redo 2 easy problems as fast as you can (for example <em>Primos</em> and <em>OOIICCVV</em>).</li>
+<li>Write your template: fast input reading, the sieve, and 2-decimal formatting (truncate vs round).</li>
+</ul>
+</section>
+<section class="card " id="tue-19-wed-20-jan"><h2>Tue 19 – Wed 20 Jan</h2>
+<p>School. No problems. Sleep well.</p>
+</section>
+<section class="card contest" id="thu-21-jan-olympiad"><h2>Thu 21 Jan — 🏆 OLYMPIAD</h2>
+<p>Read every problem first. Collect the easy test groups (10–30 points) on each problem, then go for the full solutions.</p>
+</section>
+<footer>Problem statements © their organisers (OICV and Universidad de Alicante). This site summarises them and links to the originals.</footer>
+</div></body></html>
